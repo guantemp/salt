@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="20482602-c4f2-4d7c-8556-c526a976ada0" name="Changes" comment="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;cache/pom.xml&#10;#&#9;crypto/pom.xml&#10;#&#9;crypto/target/crypto-1.0-SNAPSHOT.jar&#10;#&#9;crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class&#10;#&#9;id/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;id/target/id-1.0-SNAPSHOT.jar&#10;#&#9;id/target/test-classes/salt/hoprxi/AppTest.class&#10;#&#9;pom.xml&#10;#&#9;to/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;to/target/test-classes/salt/hoprxi/AppTest.class&#10;#&#9;to/target/to-1.0-SNAPSHOT.jar&#10;#&#9;utils/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;utils/target/utils-1.0-SNAPSHOT.jar">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/crypto/src/main/java/salt/hoprxi/crypto/PasswordService.java" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/src/main/java/salt/hoprxi/crypto/PasswordService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/PasswordServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/PasswordServiceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class" afterDir="false" />
-    </list>
+    <list default="true" id="20482602-c4f2-4d7c-8556-c526a976ada0" name="Changes" comment="202612012316" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -1249,7 +1244,7 @@
       <workItem from="1789193014880" duration="146000" />
       <workItem from="1796044442226" duration="893000" />
       <workItem from="1796093510677" duration="478000" />
-      <workItem from="1796131630145" duration="6301000" />
+      <workItem from="1796131630145" duration="6601000" />
     </task>
     <task id="LOCAL-00001" summary="202309191815">
       <created>1695118536340</created>
@@ -1489,14 +1484,6 @@
       <option name="project" value="LOCAL" />
       <updated>1752035507727</updated>
     </task>
-    <task id="LOCAL-00044" summary="202511081652">
-      <option name="closed" value="true" />
-      <created>1762591955706</created>
-      <option name="number" value="00044" />
-      <option name="presentableId" value="LOCAL-00044" />
-      <option name="project" value="LOCAL" />
-      <updated>1762591955706</updated>
-    </task>
     <task id="LOCAL-00045" summary="202602231043">
       <option name="closed" value="true" />
       <created>1771814653179</created>
@@ -1609,7 +1596,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796133543200</updated>
     </task>
-    <option name="localTasksCounter" value="59" />
+    <task id="LOCAL-00059" summary="202612012316">
+      <option name="closed" value="true" />
+      <created>1796138224491</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1796138224491</updated>
+    </task>
+    <option name="localTasksCounter" value="60" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -1633,7 +1628,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$" />
     </ignored-roots>
-    <MESSAGE value="202503151319" />
     <MESSAGE value="202503171959" />
     <MESSAGE value="202503222307" />
     <MESSAGE value="202507091231" />
@@ -1658,7 +1652,8 @@
     <MESSAGE value="202607292223" />
     <MESSAGE value="202612012157" />
     <MESSAGE value="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;cache/pom.xml&#10;#&#9;crypto/pom.xml&#10;#&#9;crypto/target/crypto-1.0-SNAPSHOT.jar&#10;#&#9;crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class&#10;#&#9;id/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;id/target/id-1.0-SNAPSHOT.jar&#10;#&#9;id/target/test-classes/salt/hoprxi/AppTest.class&#10;#&#9;pom.xml&#10;#&#9;to/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;to/target/test-classes/salt/hoprxi/AppTest.class&#10;#&#9;to/target/to-1.0-SNAPSHOT.jar&#10;#&#9;utils/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;utils/target/utils-1.0-SNAPSHOT.jar" />
-    <option name="LAST_COMMIT_MESSAGE" value="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;cache/pom.xml&#10;#&#9;crypto/pom.xml&#10;#&#9;crypto/target/crypto-1.0-SNAPSHOT.jar&#10;#&#9;crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class&#10;#&#9;id/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;id/target/id-1.0-SNAPSHOT.jar&#10;#&#9;id/target/test-classes/salt/hoprxi/AppTest.class&#10;#&#9;pom.xml&#10;#&#9;to/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;to/target/test-classes/salt/hoprxi/AppTest.class&#10;#&#9;to/target/to-1.0-SNAPSHOT.jar&#10;#&#9;utils/src/test/java/salt/hoprxi/AppTest.java&#10;#&#9;utils/target/utils-1.0-SNAPSHOT.jar" />
+    <MESSAGE value="202612012316" />
+    <option name="LAST_COMMIT_MESSAGE" value="202612012316" />
     <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
   <component name="XDebuggerManager">

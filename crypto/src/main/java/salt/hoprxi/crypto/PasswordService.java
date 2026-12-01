@@ -52,14 +52,14 @@ public class PasswordService {
     private static final Pattern EXCLUDE = Pattern.compile("^-{1,}.*");
     private static final String TEMPLATE = """
             The planText has encrypted
-            ----------------         -----------------------
-            entry                          %s
-            plan_text                   %s
-            password                 %s
-            encrypted(base64)    %s
-            encrypted(hex)          %s
-            \n
-            """;
+        ----------------         -----------------------
+        %-20s%s
+        %-20s%s
+        %-20s%s
+        %-20s%s
+        %-20s%s
+        \n
+        """;
 
     private enum ActionTag {
         DELETE, LIST, STORE, ENCRYPT, FILE, HELP,COLLECT
@@ -283,8 +283,14 @@ public class PasswordService {
         boolean ok = true;
         try {
             byte[] aesData = AESUtil.encrypt(planText.getBytes(StandardCharsets.UTF_8), key);
-            content = TEMPLATE.formatted(entry, planText, password,
-                    Base64.toBase64String(aesData), ByteToHex.toHexStr(aesData));
+            content = TEMPLATE.formatted(
+                    "entry",             entry,
+                    "plan_text",         planText,
+                    "password",          password,
+                    "encrypted(base64)", Base64.toBase64String(aesData),
+                    "encrypted(hex)",    ByteToHex.toHexStr(aesData)
+            );
+
             System.out.println(content);
         } catch (Exception e) {
             content = "encrypt failed: " + e.getMessage();
