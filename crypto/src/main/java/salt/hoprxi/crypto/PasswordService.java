@@ -389,7 +389,6 @@ public class PasswordService {
 
     /**
      * @param aPlainTextPassword
-     * @return
      */
     public static boolean isStrong(String aPlainTextPassword) {
         return calculatePasswordStrength(aPlainTextPassword) >= STRONG_THRESHOLD;
@@ -397,7 +396,6 @@ public class PasswordService {
 
     /**
      * @param aPlainTextPassword
-     * @return
      */
     public static boolean isVeryStrong(String aPlainTextPassword) {
         return calculatePasswordStrength(aPlainTextPassword) >= VERY_STRONG_THRESHOLD;
@@ -405,7 +403,6 @@ public class PasswordService {
 
     /**
      * @param plainTextPassword 文本密码
-     * @return
      */
     private static int calculatePasswordStrength(String plainTextPassword) {
         plainTextPassword = Objects.requireNonNull(plainTextPassword, "Plain text password is required");
