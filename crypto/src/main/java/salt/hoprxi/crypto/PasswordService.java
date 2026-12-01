@@ -223,7 +223,10 @@ public class PasswordService {
         }
     }
 
-    private static void encryptWithStore(String planText, String entry, String entryPasswd, String fileName, String protectedPasswd) throws NoSuchAlgorithmException, CertificateException, KeyStoreException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException, InvalidKeyException, InvalidAlgorithmParameterException, UnrecoverableKeyException {
+    private static void encryptWithStore(String planText, String entry, String entryPasswd, String fileName, String protectedPasswd)
+            throws NoSuchAlgorithmException, CertificateException, KeyStoreException, NoSuchPaddingException,
+            IllegalBlockSizeException, BadPaddingException, InvalidKeyException, InvalidAlgorithmParameterException,
+            UnrecoverableKeyException {
         Objects.requireNonNull(planText, "planText required");
         if (entry == null) entry = KEYSTORE_ENTRY;
         if (entryPasswd == null) entryPasswd = "";

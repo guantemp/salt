@@ -6,14 +6,44 @@
   <component name="ChangeListManager">
     <list default="true" id="20482602-c4f2-4d7c-8556-c526a976ada0" name="Changes" comment="202607292223">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/crypto/src/main/resources/keystore.jks" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/cache/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/src/main/java/salt/hoprxi/cache/caffeine/CaffeineCache.java" beforeDir="false" afterPath="$PROJECT_DIR$/cache/src/main/java/salt/hoprxi/cache/caffeine/CaffeineCache.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/src/main/resources/cache.conf" beforeDir="false" afterPath="$PROJECT_DIR$/cache/target/classes/cache.conf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/src/main/resources/cache_unit.conf" beforeDir="false" afterPath="$PROJECT_DIR$/cache/target/classes/cache_unit.conf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/src/main/resources/keystore.jks" beforeDir="false" afterPath="$PROJECT_DIR$/cache/target/classes/keystore.jks" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/src/main/resources/log4j2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/cache/target/classes/log4j2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/target/classes/salt/hoprxi/cache/caffeine/CaffeineCache.class" beforeDir="false" afterPath="$PROJECT_DIR$/cache/target/classes/salt/hoprxi/cache/caffeine/CaffeineCache.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/src/main/java/salt/hoprxi/crypto/PasswordService.java" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/src/main/java/salt/hoprxi/crypto/PasswordService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/EncryptServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/EncryptServiceTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/PasswordServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/PasswordServiceTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/crypto/target/crypto-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/crypto-1.0-SNAPSHOT.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/id/target/classes/salt/hoprxi/id/LongId.class" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/classes/salt/hoprxi/id/LongId.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/crypto/target/test-classes/salt/hoprxi/crypto/PasswordServiceTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/id/src/test/java/salt/hoprxi/AppTest.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/id/target/id-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/id-1.0-SNAPSHOT.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/id/target/test-classes/salt/hoprxi/id/LongIdTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/test-classes/salt/hoprxi/id/LongIdTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/id/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/id/target/test-classes/salt/hoprxi/AppTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to/src/test/java/salt/hoprxi/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/to/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/to/target/test-classes/salt/hoprxi/AppTest.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/to/target/to-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/to/target/to-1.0-SNAPSHOT.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/src/test/java/salt/hoprxi/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/utils/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/target/test-classes/salt/hoprxi/AppTest.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/utils/target/utils-1.0-SNAPSHOT.jar" beforeDir="false" afterPath="$PROJECT_DIR$/utils/target/utils-1.0-SNAPSHOT.jar" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -73,7 +103,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/guantemp/salt.git&quot;,
-    &quot;accountId&quot;: &quot;81ef24c5-573b-402b-8b16-07d11166b4be&quot;
+    &quot;accountId&quot;: &quot;2dfc1386-8aae-42ee-924b-844ef30adc22&quot;
   }
 }</component>
   <component name="MarkdownSettingsMigration">
@@ -82,12 +112,12 @@
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="customMavenHome" value="D:\Program Files\apache-maven-3.9.11" />
+        <option name="customMavenHome" value="D:\Program Files (x86)\apache-maven-3.9.11" />
         <option name="localRepository" value="D:\mvn" />
         <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
         <option name="printErrorStackTraces" value="true" />
         <option name="useMavenConfig" value="false" />
-        <option name="userSettingsFile" value="D:\Program Files\apache-maven-3.9.11\conf\settings.xml" />
+        <option name="userSettingsFile" value="D:\Program Files (x86)\apache-maven-3.9.11\conf\settings.xml" />
       </MavenGeneralSettings>
     </option>
   </component>
@@ -190,8 +220,8 @@
       <recent name="junit.framework.TestCase" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="D:\workspace\salt\cache\src\main\resources" />
       <recent name="D:\workspace\salt\cache\target\classes" />
+      <recent name="D:\workspace\salt\cache\src\main\resources" />
       <recent name="D:\workspace\salt\crypto\target\classes" />
       <recent name="D:\workspace\salt\crypto\src\test\java\salt\hoprxi" />
       <recent name="E:\workspace\salt\cache\target\test-classes" />
@@ -212,6 +242,32 @@
     </key>
   </component>
   <component name="RunManager" selected="TestNG.PasswordServiceTest">
+    <configuration default="true" type="SwaggerCodegen" show_console_on_std_err="false" show_console_on_std_out="false">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="customTemplatesPath" value="" />
+      <option name="generateToPath" value="" />
+      <option name="generationParameters">
+        <list />
+      </option>
+      <option name="generatorType" value="OPENAPI_GENERATOR_V7" />
+      <option name="jdkPath" value="Default" />
+      <option name="language" value="" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <option name="specificationPath" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="App" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.App" />
+      <module name="id" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="App" type="Application" factoryName="Application">
       <option name="ALTERNATIVE_JRE_PATH" value="21" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
@@ -243,10 +299,54 @@
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="ALTERNATIVE_JRE_PATH" value="D:/Program Files/jdk-21.0.2" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.crypto.util" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.util.AESUtilTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AesUtilTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto.util" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.util.AESUtilTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CacheFactoryTest" type="TestNG">
+      <module name="cache" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.cache" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.CacheFactoryTest" />
       <option name="GROUP_NAME" value="" />
       <option name="TEST_OBJECT" value="CLASS" />
       <option name="PARAMETERS" value="" />
@@ -287,7 +387,30 @@
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="ALTERNATIVE_JRE_PATH" value="D:/Program Files/jdk-21.0.2" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.cache.caffeine" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.caffeine.CaffeineCacheTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CaffeineCacheTest" type="TestNG">
+      <module name="cache" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.cache.caffeine" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.caffeine.CaffeineCacheTest" />
@@ -326,7 +449,70 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="DigitPreferenceFilterTest" type="TestNG">
+      <module name="utils" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.utils" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.utils.DigitPreferenceFilterTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="EncryptServiceTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.EncryptServiceTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EncryptServiceTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.EncryptServiceTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EncryptionServiceTest" type="TestNG">
       <module name="crypto" />
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
@@ -389,6 +575,48 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="HashServiceTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.HashServiceTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="L1_2CacheTest" type="TestNG">
+      <module name="cache" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.cache.l1_2" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.l1_2.L1_2CacheTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="L1_2CacheTest" type="TestNG">
       <module name="cache" />
       <shortenClasspath name="NONE" />
@@ -431,12 +659,56 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="LettuceClusterRedisClientTest" type="TestNG">
+      <module name="cache" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.cache.redis.lettuce" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.redis.lettuce.LettuceClusterRedisClientTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="LettuceStandAloneRedisClientTest" type="TestNG">
       <module name="cache" />
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="ALTERNATIVE_JRE_PATH" value="D:/Program Files/jdk-21.0.2" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.cache.redis.lettuce" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.redis.lettuce.LettuceStandAloneRedisClientTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LettuceStandAloneRedisClientTest" type="TestNG">
+      <module name="cache" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.cache.redis.lettuce" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.cache.redis.lettuce.LettuceStandAloneRedisClientTest" />
@@ -459,7 +731,30 @@
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="ALTERNATIVE_JRE_PATH" value="D:/Program Files/jdk-21.0.2" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.id" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.id.LongIdTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LongIdTest" type="TestNG">
+      <module name="id" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.id" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.id.LongIdTest" />
@@ -482,10 +777,54 @@
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="ALTERNATIVE_JRE_PATH" value="D:/Program Files/jdk-21.0.2" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.crypto" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.PasswordServiceTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PasswordServiceTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../Program Files/jdk-21.0.2" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.PasswordServiceTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PinYinTest" type="TestNG">
+      <module name="to" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.to" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.to.PinYinTest" />
       <option name="GROUP_NAME" value="" />
       <option name="TEST_OBJECT" value="CLASS" />
       <option name="PARAMETERS" value="" />
@@ -544,12 +883,78 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="RandomGeneratorTest" type="TestNG">
+      <module name="utils" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.utils" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.utils.RandomGeneratorTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ResourceWherePathTest" type="TestNG">
       <module name="utils" />
       <shortenClasspath name="NONE" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.utils" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.utils.ResourceWhereTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ResourceWherePathTest" type="TestNG">
+      <module name="utils" />
+      <shortenClasspath name="NONE" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.utils" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.utils.ResourceWhereTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SM4UtilTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto.util" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.util.SM4UtilTest" />
       <option name="GROUP_NAME" value="" />
       <option name="TEST_OBJECT" value="CLASS" />
       <option name="PARAMETERS" value="" />
@@ -596,6 +1001,50 @@
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.utils" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.utils.SelectorTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SelectorTest" type="TestNG">
+      <module name="utils" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.utils" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.utils.SelectorTest" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StoreKeyLoadTest" type="TestNG">
+      <module name="crypto" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <option name="SUITE_NAME" value="" />
+      <option name="PACKAGE_NAME" value="salt.hoprxi.crypto.util" />
+      <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.util.StoreKeyLoadTest" />
       <option name="GROUP_NAME" value="" />
       <option name="TEST_OBJECT" value="CLASS" />
       <option name="PARAMETERS" value="" />
@@ -832,6 +1281,10 @@
       <workItem from="1786172076910" duration="1413000" />
       <workItem from="1787647422030" duration="613000" />
       <workItem from="1787669743209" duration="2890000" />
+      <workItem from="1789193014880" duration="146000" />
+      <workItem from="1796044442226" duration="893000" />
+      <workItem from="1796093510677" duration="478000" />
+      <workItem from="1796131630145" duration="1790000" />
     </task>
     <task id="LOCAL-00001" summary="202309191815">
       <created>1695118536340</created>
@@ -1248,7 +1701,7 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/crypto/src/test/java/salt/hoprxi/crypto/PasswordServiceTest.java</url>
-          <line>149</line>
+          <line>144</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
