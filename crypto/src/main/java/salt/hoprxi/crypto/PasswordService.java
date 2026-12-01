@@ -19,18 +19,22 @@ import org.bouncycastle.util.encoders.Base64;
 import salt.hoprxi.crypto.util.AESUtil;
 import salt.hoprxi.to.ByteToHex;
 
-import javax.crypto.*;
+import javax.crypto.KeyGenerator;
+import javax.crypto.SecretKey;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardOpenOption;
 import java.security.*;
 import java.security.cert.CertificateException;
 import java.util.EnumSet;
 import java.util.Enumeration;
 import java.util.Objects;
+import java.util.function.BiConsumer;
 import java.util.regex.Pattern;
 
 /***
@@ -46,15 +50,26 @@ public class PasswordService {
     private static final int VERY_STRONG_THRESHOLD = 40;
     private static final Pattern CHINESE_PATTERN = Pattern.compile("[\u4e00-\u9fa5]");
     private static final Pattern EXCLUDE = Pattern.compile("^-{1,}.*");
+    private static final String TEMPLATE = """
+            The planText has encrypted
+            ----------------         -----------------------
+            entry                          %s
+            plan_text                   %s
+            password                 %s
+            encrypted(base64)    %s
+            encrypted(hex)          %s
+            \n
+            """;
 
     private enum ActionTag {
-        DELETE, LIST, STORE, ENCRYPT, FILE, HELP
+        DELETE, LIST, STORE, ENCRYPT, FILE, HELP,COLLECT
     }
 
     public static final String KEYSTORE_ENTRY = "security.keystore.aes.password";
 
-    public static void main(String[] args) throws NoSuchAlgorithmException, CertificateException, KeyStoreException, IOException, InvalidAlgorithmParameterException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException, InvalidKeyException, UnrecoverableKeyException {
-        String param1 = null, param2 = null, param3 = null;
+    public static void main(String[] args) throws NoSuchAlgorithmException, CertificateException, KeyStoreException,
+            IOException,  UnrecoverableKeyException {
+        String param1 = null, param2 = null, param3 = null, param4 = null;
         String fileName = "keystore.jks", protectPasswd = "";
         EnumSet<ActionTag> set = EnumSet.noneOf(ActionTag.class);
         for (int i = 0, j = args.length; i < j; i++) {
@@ -84,6 +99,10 @@ public class PasswordService {
                     if (j > i + 3) {
                         if (EXCLUDE.matcher(args[i + 3]).matches()) break;
                         else param3 = args[i + 3];
+                    }
+                    if (j > i + 4) {
+                        if (EXCLUDE.matcher(args[i + 4]).matches()) break;
+                        else param4 = args[i + 4];
                     }
                     break;
                 case "-S":
@@ -116,6 +135,11 @@ public class PasswordService {
                         else param1 = args[i + 1];
                     }
                     break;
+                case "-o":
+                case "--out":
+                    set.add(ActionTag.COLLECT);
+                    if (j > i + 1 && !EXCLUDE.matcher(args[i + 1]).matches()) param4 = args[i + 1];
+                    break;
                 case "-h":
                 case "--help":
                     set.add(ActionTag.HELP);
@@ -144,10 +168,13 @@ public class PasswordService {
             } else if (set.contains(ActionTag.DELETE)) {
                 delete(param1, fileName, protectPasswd);
             } else if (set.contains(ActionTag.ENCRYPT)) {
+                BiConsumer<String, Boolean> callback = (set.contains(ActionTag.COLLECT))
+                        ? fileWriterCallback(Path.of(param4), true)
+                        : PRINT_ONLY;
                 if (set.contains(ActionTag.FILE)) {
-                    encryptWithStore(param1, param2, param3, fileName, protectPasswd);
+                    PasswordService.encryptWithStore(param1, param2, param3, fileName, protectPasswd, callback);
                 } else {
-                    encrypt(param1, param2);
+                    PasswordService.encrypt(param1, param2, callback);
                 }
             }
             if (set.contains(ActionTag.LIST)) list(fileName, protectPasswd);
@@ -223,10 +250,8 @@ public class PasswordService {
         }
     }
 
-    private static void encryptWithStore(String planText, String entry, String entryPasswd, String fileName, String protectedPasswd)
-            throws NoSuchAlgorithmException, CertificateException, KeyStoreException, NoSuchPaddingException,
-            IllegalBlockSizeException, BadPaddingException, InvalidKeyException, InvalidAlgorithmParameterException,
-            UnrecoverableKeyException {
+    private static void encryptWithStore(String planText, String entry, String entryPasswd, String fileName, String protectedPasswd, BiConsumer<String, Boolean> callback)
+            throws NoSuchAlgorithmException, CertificateException, KeyStoreException, UnrecoverableKeyException {
         Objects.requireNonNull(planText, "planText required");
         if (entry == null) entry = KEYSTORE_ENTRY;
         if (entryPasswd == null) entryPasswd = "";
@@ -237,32 +262,66 @@ public class PasswordService {
             if (keyStore.containsAlias(entry)) {
                 SecretKey secKey = (SecretKey) keyStore.getKey(entry, entryPasswd.toCharArray());
                 //System.out.println(Base64.toBase64String(secKey.getEncoded()));
-                encrypt(entry, planText, secKey, Base64.toBase64String(secKey.getEncoded()));
+                PasswordService.encrypt(entry, planText, secKey, Base64.toBase64String(secKey.getEncoded()), callback);
             }
         } catch (IOException e) {
             System.out.println("Keystore was not exists filename=：" + fileName);
         }
     }
 
-    private static void encrypt(String planText, String password) throws NoSuchAlgorithmException, InvalidAlgorithmParameterException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException, InvalidKeyException {
+    private static void encrypt(String planText, String password, BiConsumer<String, Boolean> callback) throws NoSuchAlgorithmException {
         Objects.requireNonNull(planText, "planText required");
         if (password == null) password = PasswordService.nextStrongPasswd();
         KeyGenerator gen = KeyGenerator.getInstance("AES");
         gen.init(256, new SecureRandom(password.getBytes(StandardCharsets.UTF_8)));
         SecretKey secretKey = gen.generateKey();
-        encrypt(PasswordService.KEYSTORE_ENTRY, planText, secretKey, password);
+        PasswordService.encrypt(PasswordService.KEYSTORE_ENTRY, planText, secretKey, password, callback);
     }
 
-    private static void encrypt(String entry, String planText, SecretKey key, String password) throws NoSuchAlgorithmException, InvalidAlgorithmParameterException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException, InvalidKeyException {
-        byte[] aesData = AESUtil.encrypt(planText.getBytes(StandardCharsets.UTF_8), key);
-        System.out.println("The planText has encrypted\n" + "----------------         -----------------------\n"
-                + "entry                    " + entry
-                + "\n" + "plan_text                "
-                + planText + "\n" + "password                 "
-                + password + "\n" + "encrypted(base64)        "
-                + Base64.toBase64String(aesData) + "\n" + "encrypted(hex)           "
-                + ByteToHex.toHexStr(aesData));
+    private static void encrypt(String entry, String planText, SecretKey key, String password, BiConsumer<String, Boolean> callback) {
+        String content;
+        boolean ok = true;
+        try {
+            byte[] aesData = AESUtil.encrypt(planText.getBytes(StandardCharsets.UTF_8), key);
+            content = TEMPLATE.formatted(entry, planText, password,
+                    Base64.toBase64String(aesData), ByteToHex.toHexStr(aesData));
+            System.out.println(content);
+        } catch (Exception e) {
+            content = "encrypt failed: " + e.getMessage();
+            ok = false;
+        }
+        if (callback != null)
+            callback.accept(content, ok);
     }
+
+    private static final BiConsumer<String, Boolean> PRINT_ONLY = (content, ok) -> {
+        if (ok) System.out.println(content);
+        else System.err.println(content);
+    };
+
+    /**
+     * 写文件的回调：ok=true 才落盘
+     */
+    public static BiConsumer<String, Boolean> fileWriterCallback(Path filePath, boolean append) {
+        return (content, ok) -> {
+            if (!ok) {
+                System.err.println("生成失败，跳过写文件");
+                return;
+            }
+            try {
+                if (filePath.getParent() != null) Files.createDirectories(filePath.getParent());
+                StandardOpenOption[] opts = append
+                        ? new StandardOpenOption[]{StandardOpenOption.CREATE, StandardOpenOption.APPEND}
+                        : new StandardOpenOption[]{StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING};
+                Files.writeString(filePath, content, StandardCharsets.UTF_8, opts);
+                System.out.println(content);                       // 照旧打印
+                System.out.println("已写入文件: " + filePath.toAbsolutePath());
+            } catch (IOException e) {
+                System.err.println("写文件失败: " + e.getMessage());
+            }
+        };
+    }
+
 
     /**
      * @return
@@ -380,4 +439,5 @@ public class PasswordService {
         }
         return strength;
     }
+
 }
