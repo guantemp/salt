@@ -206,7 +206,7 @@
       <recent name="salt.hoprxi.crypto" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.PasswordServiceTest">
+  <component name="RunManager" selected="TestNG.StoreKeyLoadTest">
     <configuration default="true" type="SwaggerCodegen" show_console_on_std_err="false" show_console_on_std_out="false">
       <option name="allowRunningInParallel" value="false" />
       <option name="customTemplatesPath" value="" />
@@ -1007,6 +1007,8 @@
       <module name="crypto" />
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="21" />
       <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="salt.hoprxi.crypto.util" />
       <option name="MAIN_CLASS_NAME" value="salt.hoprxi.crypto.util.StoreKeyLoadTest" />
