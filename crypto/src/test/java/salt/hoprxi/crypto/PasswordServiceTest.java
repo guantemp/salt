@@ -52,6 +52,8 @@ public class PasswordServiceTest {
         PasswordService.main(new String[]{"-S", "slave.tooo.top:9201", PasswordService.nextStrongPasswd(), "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-S", "slave.tooo.top:6543", PasswordService.nextStrongPasswd(), "Qwe123465Pg", "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-S", "slave.tooo.top:6544", PasswordService.nextStrongPasswd(), "Qwe123465Pg", "-f", "d:\\keystore.jks", "Qwe123465"});
+        PasswordService.main(new String[]{"-S", "slave.tooo.top:6540", PasswordService.nextStrongPasswd(), "-f", "d:\\keystore.jks", "Qwe123465"});
+        PasswordService.main(new String[]{"-S", "slave.tooo.top:6541", PasswordService.nextStrongPasswd(), "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-l", "-f", "d:\\keystore.jks", "Qwe123465"});
         System.out.println("Start encrypt\n");
         PasswordService.main(new String[]{"-e", "Qwe123465", "slave.tooo.top:6379", "Qwe123465Re", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
@@ -59,6 +61,10 @@ public class PasswordServiceTest {
         PasswordService.main(new String[]{"-e", "Qwe123465", "slave.tooo.top:6544", "Qwe123465Pg", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-e", "postgres", "slave.tooo.top:6543", "Qwe123465Pg", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-e", "Qwe123465", "slave.tooo.top:6543", "Qwe123465Pg", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
+        PasswordService.main(new String[]{"-e", "postgres", "slave.tooo.top:6540", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
+        PasswordService.main(new String[]{"-e", "Qwe123465", "slave.tooo.top:6540", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
+        PasswordService.main(new String[]{"-e", "postgres", "slave.tooo.top:6541", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
+        PasswordService.main(new String[]{"-e", "Qwe123465", "slave.tooo.top:6541", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-e", "elastic", "slave.tooo.top:9200", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-e", "Qwe123465", "slave.tooo.top:9200", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
         PasswordService.main(new String[]{"-e", "elastic", "slave.tooo.top:9201", "-o", "d:\\result.txt", "-f", "d:\\keystore.jks", "Qwe123465"});
