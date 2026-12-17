@@ -177,10 +177,10 @@ public final class StoreKeyLoad {
      * 仅打 warn 日志，不影响其它条目。
      */
     public static void loadSecretKey(String keystoreFile, String keystoreFileProtectedPasswd) {
-        if (keystoreFileProtectedPasswd == null) {
+        if (keystoreFileProtectedPasswd == null)
             keystoreFileProtectedPasswd = "";
-        }
         char[] ksPass = keystoreFileProtectedPasswd.toCharArray();
+        char[] emptyPass = new char[0];
 
         try (InputStream fis = Thread.currentThread().getContextClassLoader()
                 .getResourceAsStream(keystoreFile)) {
@@ -188,36 +188,29 @@ public final class StoreKeyLoad {
                 LOGGER.error("Keystore not found in classpath: {}", keystoreFile);
                 return;
             }
-
             KeyStore keyStore = KeyStore.getInstance("JCEKS");
-            keyStore.load(fis, ksPass);
+            keyStore.load(fis, ksPass);   // 打开库本身仍用 keystore 密码
 
-            int loaded = 0;
-            int skipped = 0;
-
+            int loaded = 0, skipped = 0;
             java.util.Enumeration<String> aliases = keyStore.aliases();
             while (aliases.hasMoreElements()) {
                 String alias = aliases.nextElement();
-                if (!keyStore.isKeyEntry(alias)) {   // 只处理密钥条目，跳过证书等
-                    continue;
-                }
-
+                if (!keyStore.isKeyEntry(alias)) continue;
                 try {
-                    Key key = keyStore.getKey(alias, ksPass);   // 用 keystore 密码取
-                    if (key instanceof SecretKey) {
-                        SECRET_KEY_PARAMETER.put(alias, (SecretKey) key);
+                    Key k = keyStore.getKey(alias, emptyPass);  // 只用空密码取
+                    if (k instanceof SecretKey) {
+                        SECRET_KEY_PARAMETER.put(alias, (SecretKey) k);
                         loaded++;
                     }
                 } catch (UnrecoverableKeyException e) {
-                    // 该条目有单独密码，用 keystore 密码取不出来 → 按策略放弃
+                    // 该条目有单独密码 → 放弃
                     skipped++;
-                    LOGGER.warn("Skip alias '{}': entry has its own password, ignored", alias);
+                    LOGGER.warn("Skip alias '{}': has its own password, ignored", alias);
                 } catch (NoSuchAlgorithmException e) {
                     LOGGER.warn("Skip alias '{}': {}", alias, e.getMessage());
                 }
             }
-
-            LOGGER.info("loadSecretKey done, keystore={}, loaded={}, skipped(with own password)={}",
+            LOGGER.info("loadSecretKey done, keystore={}, loaded={}, skipped={}",
                     keystoreFile, loaded, skipped);
         } catch (KeyStoreException | NoSuchAlgorithmException | CertificateException e) {
             LOGGER.error("Not find key store file in {}", keystoreFile, e);
