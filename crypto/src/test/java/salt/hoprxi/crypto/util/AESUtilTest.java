@@ -101,10 +101,10 @@ public class AESUtilTest {
 
     @Test
     public void testDecrypt() throws NoSuchAlgorithmException, InvalidAlgorithmParameterException, NoSuchPaddingException, IllegalBlockSizeException, BadPaddingException, InvalidKeyException {
-        byte[] decrypt = AESUtil.decrypt(Base64.getDecoder().decode("/sITdvnejY/puuOIVPdVaILmbztcp46j6M73HcQQPyK9T2qxUEZ6XjIIHkBwUTP3"), key);
+        byte[] decrypt = AESUtil.decrypt(Base64.getDecoder().decode("xTgsqT3rzsuKDobCrXkqFG2RSrhna3Qgi7qwxgg+YGYpIs+sC9WYjhELl7SP"), key);
         System.out.println("AES解密结果(base64):" + new String(decrypt, StandardCharsets.UTF_8));
 
-        decrypt = AESUtil.decrypt(ByteToHex.toBytes("e6632ab206c6f13f874058f6291f84154c5ca5fe0a28eb23097dc5fc000a9c596f9a4d3c25e5ce6567c7a05281e4239f"), key);
+        decrypt = AESUtil.decrypt(ByteToHex.toBytes("c5382ca93debcecb8a0e86c2ad792a146d914ab8676b74208bbab0c6083e60662922cfac0bd5988e110b97b48f"), key);
         System.out.println("AES解密结果(base64):" + new String(decrypt, StandardCharsets.UTF_8));
     }
 }

@@ -17,7 +17,7 @@
 package salt.hoprxi.crypto.util;
 
 import javax.crypto.*;
-import javax.crypto.spec.IvParameterSpec;
+import javax.crypto.spec.GCMParameterSpec;
 import java.security.InvalidAlgorithmParameterException;
 import java.security.InvalidKeyException;
 import java.security.NoSuchAlgorithmException;
@@ -26,11 +26,13 @@ import java.util.Objects;
 
 /***
  * @author <a href="www.hoprxi.com/authors/guan xiangHuan">guan xiangHuang</a>
- * @since JDK8.0
- * @version 0.0.1 builder 2024-05-29
+ * @since JDK21
+ * @version 0.0.2 builder 2026-12-18
  */
 public class AESUtil {
-    private static final String ALGORITHM_NAME_CBC_PADDING = "AES/CBC/PKCS5Padding";
+    private static final String ALGORITHM_NAME = "AES/GCM/NoPadding";
+    private static final int IV_LEN = 12;          // GCM 推荐 12 字节
+    private static final int TAG_LEN_BITS = 128;   // 认证标签 128 bit
 
     /**
      * @param data
@@ -43,12 +45,11 @@ public class AESUtil {
         Objects.requireNonNull(key, "key is required");
 
         SecureRandom secureRandom = new SecureRandom();//SecureRandom.getInstance("SHA1PRNG");
-        byte[] iv = new byte[16];
+        byte[] iv = new byte[IV_LEN];
         secureRandom.nextBytes(iv);
-        IvParameterSpec ivParameterSpec = new IvParameterSpec(iv);
 
-        Cipher cipher = Cipher.getInstance(ALGORITHM_NAME_CBC_PADDING);
-        cipher.init(Cipher.ENCRYPT_MODE, key, ivParameterSpec);
+        Cipher cipher = Cipher.getInstance(ALGORITHM_NAME);
+        cipher.init(Cipher.ENCRYPT_MODE, key, new GCMParameterSpec(TAG_LEN_BITS, iv));
         byte[] encrypted = cipher.doFinal(data);
 
         byte[] mix = new byte[iv.length + encrypted.length];
@@ -63,17 +64,18 @@ public class AESUtil {
      * @return
      */
     public static byte[] decrypt(byte[] data, SecretKey key) throws NoSuchPaddingException, NoSuchAlgorithmException, InvalidAlgorithmParameterException, InvalidKeyException, IllegalBlockSizeException, BadPaddingException {
-        Objects.requireNonNull(data, "data is required");
+        if (data == null || data.length <= IV_LEN) {
+            throw new IllegalArgumentException("ciphertext too short (missing IV/tag)");
+        }
         Objects.requireNonNull(key, "key is required");
         //SecureRandom secureRandom = new SecureRandom();//SecureRandom.getInstance("SHA1PRNG");
-        byte[] iv = new byte[16];
-        byte[] encrypted = new byte[data.length - 16];
+        byte[] iv = new byte[IV_LEN];
+        byte[] encrypted = new byte[data.length - IV_LEN];
         System.arraycopy(data, 0, iv, 0, iv.length);
         System.arraycopy(data, iv.length, encrypted, 0, encrypted.length);
 
-        IvParameterSpec ivParameterSpec = new IvParameterSpec(iv);
-        Cipher cipher = Cipher.getInstance(ALGORITHM_NAME_CBC_PADDING);
-        cipher.init(Cipher.DECRYPT_MODE, key, ivParameterSpec);
+        Cipher cipher = Cipher.getInstance(ALGORITHM_NAME);
+        cipher.init(Cipher.DECRYPT_MODE, key, new GCMParameterSpec(TAG_LEN_BITS, iv));
         return cipher.doFinal(encrypted);
     }
 }

@@ -56,8 +56,8 @@ import java.util.regex.Pattern;
  * 非线程安全，建议在应用启动阶段单线程完成加载后再并发读取。</p>
  *
  * @author <a href="www.hoprxi.com/authors/guan xiangHuan">guan xiangHuang</a>
- * @since JDK8.0
- * @version 0.0.1 builder 2024-09-21
+ * @since JDK21
+ * @version 0.0.2 builder 2026-12-18
  */
 public final class StoreKeyLoad {
     public static final Map<String, SecretKey> SECRET_KEY_PARAMETER = new HashMap<>();
