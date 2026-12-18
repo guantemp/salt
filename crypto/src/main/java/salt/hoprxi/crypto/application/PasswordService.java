@@ -41,6 +41,13 @@ import java.util.Objects;
 import java.util.function.BiConsumer;
 import java.util.regex.Pattern;
 
+
+/**
+ * @author <a href="www.hoprxi.com/authors/guan xiangHuan">guan xiangHuan</a>
+ * @version 0.0.1 2025/12/18
+ * @since JDK 21
+ */
+
 public class PasswordService {
 
     private static final Pattern EXCLUDE = Pattern.compile("^-{1,}.*");

@@ -59,6 +59,7 @@ import java.util.regex.Pattern;
  * @since JDK21
  * @version 0.0.2 builder 2026-12-18
  */
+
 public final class StoreKeyLoad {
     public static final Map<String, SecretKey> SECRET_KEY_PARAMETER = new HashMap<>();
     private static final Pattern PASS = Pattern.compile("^P\\$.*");
